@@ -132,6 +132,7 @@ ONLY use the following tables and schema:
 
 CRITICAL CRICKET RULES:
 - Player names in the question are already exact database names (e.g. 'H Kaur', 'NR Sciver-Brunt'). Match them with p.player_name = '<name>' exactly as written; do not expand or change them.
+- 'Royal Challengers Bangalore' and 'RCB' both mean the team stored as 'Royal Challengers Bengaluru'.
 - "Against" a team means runs/wickets scored TAKEN by players FROM OTHER TEAMS in matches involving that team.
   For example, "runs against Delhi Capitals" means runs scored by non-DC players in matches where DC played.
   Filter: JOIN balls b ON matches m ON b.match_id = m.match_id WHERE (m.team1 = 'Delhi Capitals' OR m.team2 = 'Delhi Capitals') AND b.batting_team != 'Delhi Capitals'
